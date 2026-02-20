@@ -28,21 +28,7 @@ Search and enable each one.
 
 ---
 
-### 3. Create an Artifact Registry Repository
-
-Go to:
-
-Artifact Registry → Repositories → Create Repository
-
-Use:
-
-- Format: Docker
-- Name: templateapi
-- Region: us-central1 or your preferred region
-
----
-
-### 4. Create a Service Account for GitHub Actions
+### 3. Create a Service Account for GitHub Actions
 
 Go to:
 
@@ -62,7 +48,7 @@ Click Done.
 
 ---
 
-### 5. Generate the Service Account Key
+### 4. Generate the Service Account Key
 
 1. Open the service account you just created
 2. Go to the Keys tab
@@ -76,7 +62,7 @@ Do not commit this file to your repository.
 
 ---
 
-### 6. Add GitHub Repository Secrets
+### 5. Add GitHub Repository Secrets
 
 In your GitHub repository:
 
@@ -92,7 +78,7 @@ Value: paste the entire contents of the downloaded JSON file
 
 ---
 
-### 7. Configure MongoDB for Production
+### 6. Configure MongoDB for Production
 
 Cloud Run does not provide MongoDB.
 
@@ -114,7 +100,7 @@ Do not store secrets inside appsettings.json.
 
 ---
 
-### 8. GitHub Actions Workflow
+### 7. GitHub Actions Workflow
 
 Create this file:
 
