@@ -1,5 +1,3 @@
-## Deploy to Google Cloud Run via GitHub Actions
-
 This project can automatically deploy to Google Cloud Run whenever changes are merged into the `main` branch.
 
 ---
